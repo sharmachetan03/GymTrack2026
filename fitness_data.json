@@ -1,9 +1,9 @@
 {
-    "steps": null,
-    "calories": 0,
-    "distance_km": 0.0,
-    "restingHR": null,
-    "maxHR": null,
+    "steps": 9518,
+    "calories": 655,
+    "distance_km": 7.65,
+    "restingHR": 68,
+    "maxHR": 158,
     "spo2": "--",
-    "last_updated": "Nov 28, 2026 06:33 AM"
+    "last_updated": "Nov 28, 2026 08:30 PM"
 }
